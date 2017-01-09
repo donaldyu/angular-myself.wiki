@@ -1,5 +1,5 @@
-**In-Depth Guide**
-* [[State Manager|Home]]
+**angular基础知识点**
+* [[scope]]
 * [[Nested States and Nested Views]]
 * [[Multiple Named Views]]
 * [[URL Routing]]
